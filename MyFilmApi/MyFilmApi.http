@@ -1,0 +1,6 @@
+@MyFilmApi_HostAddress = http://localhost:5134
+
+GET {{MyFilmApi_HostAddress}}/film
+Accept: application/json
+
+###
