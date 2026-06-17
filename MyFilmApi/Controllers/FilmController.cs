@@ -4,7 +4,13 @@ using MyFilmApi.Models;
 namespace MyFilmApi.Controllers
 {
     [ApiController]
-    [Route("api/[controller]")]
+    [Route("films")]
+
+    //FilmController.cs
+    //При написании: ["Route[controller]"]
+    //
+    //https://localhost:7162/films/1
+    //
     public class FilmController : ControllerBase
     {
         List<Film> FilmList = new List<Film>
